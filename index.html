@@ -90,33 +90,6 @@
             display: block;
         }
 
-        .blessing-text {
-            font-family: 'Cormorant Garamond', serif;
-            font-style: italic;
-            font-size: 0.95rem;
-            letter-spacing: 1px;
-            color: var(--rose-gold-bright);
-            margin-bottom: 18px;
-        }
-
-        .host-names {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.35rem;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-            color: #ffffff;
-            line-height: 1.4;
-            margin-bottom: 10px;
-        }
-
-        .invite-prose {
-            font-size: 0.82rem;
-            line-height: 1.7;
-            color: #ebd8d4;
-            max-width: 340px;
-            margin: 0 auto 22px auto;
-            font-weight: 300;
-        }
 
         .event-title-bengali {
             font-family: 'Cormorant Garamond', serif;
@@ -136,33 +109,48 @@
             margin-bottom: 24px;
         }
 
-        /* Couple & Parents Lineage Block */
-        .couple-block {
-            margin: 8px 0 12px 0;
-        }
-
-        .person-name {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 2.5rem;
-            font-weight: 600;
-            letter-spacing: 1.5px;
-            color: #ffffff;
-            line-height: 1.1;
-        }
-
-        .lineage-text {
-            font-size: 0.78rem;
-            color: var(--rose-gold-bright);
-            margin-top: 4px;
-            letter-spacing: 0.5px;
-        }
-
-        .with-connector {
+        .invite-opening {
             font-family: 'Cormorant Garamond', serif;
             font-style: italic;
-            font-size: 1.35rem;
+            font-size: 1.15rem;
+            line-height: 1.5;
+            color: #f4e6e3;
+            margin-bottom: 24px;
+            font-weight: 400;
+        }
+
+        .person-block {
+            margin: 4px 0;
+        }
+
+        .full-name-italic {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-weight: 700;
+            font-size: 2.15rem;
+            letter-spacing: 0.5px;
+            color: var(--rose-gold-bright);
+            line-height: 1.15;
+            margin-bottom: 6px;
+        }
+
+        .parent-lineage {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 0.98rem;
+            line-height: 1.45;
+            color: #e6d0cc;
+            font-weight: 400;
+        }
+
+        .decorative-amp {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-weight: 600;
+            font-size: 1.85rem;
             color: var(--gold-accent);
-            margin: 10px 0;
+            margin: 14px 0;
+            line-height: 1;
         }
 
         /* Overlapping Oval Portrait Card */
@@ -457,6 +445,7 @@
 <div class="invite-wrapper">
 
     <!-- 1. Family-Hosted Traditional Hero -->
+    <!-- 1. Hero Header matching screenshot hierarchy -->
     <div class="hero-header animate-in">
         <!-- Bengali Lotus / Alpana Crest SVG -->
         <svg class="alpana-crest" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -468,26 +457,30 @@
             <circle cx="40" cy="40" r="3" fill="#c89d54"/>
         </svg>
 
-        <p class="blessing-text">With the Heavenly Blessings of the Almighty</p>
-
-        <!-- Host Parents' Names -->
-        <p class="host-names">Ms. Sumita Datta &amp; Mr. Om Prakash Raut</p>
-        <p class="invite-prose">
-            Solicit your gracious presence and blessings on the auspicious occasion of the
+        <p class="invite-opening">
+            We are delighted to invite you to the<br>
+            joyful wedding reception of
         </p>
 
-        <h1 class="event-title-bengali">Wedding Reception</h1>
-        <p class="event-subtitle">Preeti Bhoj</p>
+        <!-- Groom Block -->
+        <div class="person-block">
+            <h1 class="full-name-italic">Utsav Raut</h1>
+            <p class="parent-lineage">
+                Son of Mr. Om Prakash Raut &amp; Mrs.<br>
+                Sumita Datta
+            </p>
+        </div>
 
-        <!-- Couple & Lineage -->
-        <div class="couple-block">
-            <h2 class="person-name">Utsav</h2>
-            <p class="lineage-text">(Beloved Son of Ms. Sumita Datta &amp; Mr. Om Prakash Raut)</p>
+        <!-- Decorative Ampersand -->
+        <div class="decorative-amp">&amp;</div>
 
-            <p class="with-connector">with</p>
-
-            <h2 class="person-name">Shreya</h2>
-            <p class="lineage-text">(Beloved Daughter of Mrs. Mousumi Majumder &amp; Mr. Abhijit Majumder)</p>
+        <!-- Bride Block -->
+        <div class="person-block">
+            <h1 class="full-name-italic">Shreya Majumder</h1>
+            <p class="parent-lineage">
+                Daughter of Mr. Abhijit Majumder &amp; Mrs.<br>
+                Mousumi Majumder
+            </p>
         </div>
     </div>
 
